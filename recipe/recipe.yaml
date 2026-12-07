@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: prek
-  version: "0.6.0"
+  version: "0.6.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/j178/${{ name }}/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 6a18ae8d457f465c78ad1ce5a3e7c2ea88c09bf0bb11940edb86d52cf3b7e750
+  sha256: fcd17ad7f9acbaeb6053153f394ce161d53a266157fb859be03fc0a397cb11ee
 
 build:
   number: 0
